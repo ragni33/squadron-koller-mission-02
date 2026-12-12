@@ -1,0 +1,32 @@
+Automated FST simulator. Bracketed tokens are simulated channel noise.
+NOISY INTERROGATION TRANSCRIPT (seed=42)
+Turn 01 | User: System wake up.
+Turn 01 | System [GREETING]: System awake. Please state destination. [NOISE:Green]
+
+Turn 02 | User: Destination Sirius B
+Turn 02 | System [COLLECT_SLOTS]: Missing parameters: speed, clearance_code. [NOISE:Banana]
+
+Turn 03 | User: Warp 5
+Turn 03 | System [COLLECT_SLOTS]: Missing parameters: clearance_code. [NOISE:Banana]
+
+Turn 04 | User: Code ALPHA
+Turn 04 | System [CONFIRMATION]: Confirm Sirius_B W5 CALPHA? [NOISE:Green]
+
+Turn 05 | User: No wait, change destination to Mars.
+Turn 05 | System [COLLECT_SLOTS]: Slots cleared. State destination, speed, code. [NOISE:Quantum]
+
+Turn 06 | User: Destination Mars
+Turn 06 | System [COLLECT_SLOTS]: Missing parameters: speed, clearance_code. [NOISE:Labyrinth]
+
+Turn 07 | User: Speed Banana
+Turn 07 | System [COLLECT_SLOTS]: Missing parameters: speed, clearance_code. [NOISE:Labyrinth]
+
+Turn 08 | User: Warp 7
+Turn 08 | System [COLLECT_SLOTS]: Missing parameters: clearance_code. [NOISE:Labyrinth]
+
+Turn 09 | User: Code OMEGA
+Turn 09 | System [CONFIRMATION]: Confirm Mars W7 COMEGA? [NOISE:Green]
+
+Turn 10 | User: Yes
+Turn 10 | System [TERMINAL]: Confirmed. Simulated jump complete. [NOISE:Banana]
+
